@@ -8,350 +8,34 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-SUMMARY:Humanities West Presents A Veiled History of Masks
-DTSTART:20261031T000000Z
-DTEND:20261031T020000Z
-DTSTAMP:20261101T124323Z
-UID:37ba564f-266e-5160-9220-2633349945c2
-DESCRIPTION:Humanities West indulges our psychological preference to mask 
- our personalities in public\, for all the obvious reasons\, by presenting 
- a veiled history of the widespread human cultural affinity for wearing phy
- sical masks over our otherwise all-too-revealing faces.\n\nMore info & tic
- kets: https://www.commonwealthclub.org/events/2026-10-30/humanities-west-p
- resents-veiled-history-masks
-LOCATION:The Commonwealth Club of California\, Taube Family Auditorium\, S
- an Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-10-30/humanities-west-pre
- sents-veiled-history-masks
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Practicing Pediatrics with Kids and Parents in the Age of AI
-DTSTART:20261103T013000Z
-DTEND:20261103T033000Z
-DTSTAMP:20261101T124323Z
-UID:151c87c0-be72-5adb-8922-7106ea459038
-DESCRIPTION:The 16th annual Lundberg Institute Lecture focuses on artifici
- al intelligence and how it is changing the way families seek answers and t
- he way physicians care for children. But what will it mean for the relatio
- nship between them? \n\nMore info & tickets: https://www.commonwealthclub
- .org/events/2026-11-02/practicing-pediatrics-kids-and-parents-age-ai
-LOCATION:The Commonwealth Club of California\, Toni Rembe Rock Auditorium
- \, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-02/practicing-pediatri
- cs-kids-and-parents-age-ai
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:‘Traces’ Documentary Film Screening and Q&A
-DTSTART:20261103T023000Z
-DTEND:20261103T043000Z
-DTSTAMP:20261101T124323Z
-UID:39ebebe9-fb01-50a1-8eff-ad260294d9b1
-DESCRIPTION:Join us for a special screening of the documentary Traces\, fe
- aturing Ukrainian women survivors of wartime sexual violence and torture r
- esulting from Russia’s invasion of their country.\n\nMore info & tickets
- : https://www.commonwealthclub.org/events/2026-11-02/traces-documentary-fi
- lm-screening-and-qa
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
- torium\, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-02/traces-documentary-
- film-screening-and-qa
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Shi’a in the Arab World and Iran
-DTSTART:20261104T230000Z
-DTEND:20261105T010000Z
-DTSTAMP:20261101T124323Z
-UID:a883ebbd-6806-5826-87c5-87476b48bdcd
-DESCRIPTION:The program examines the Arab Shi’a communities and Iran’s
-  political influence\, transnational connections\, geopolitics\, and what 
- it means for the Middle East\, U.S. foreign policy and the U.S.-Iran confl
- ict.\n\nMore info & tickets: https://www.commonwealthclub.org/events/2026-
- 11-04/shia-arab-world-and-iran
-LOCATION:The Commonwealth Club of California
-URL:https://www.commonwealthclub.org/events/2026-11-04/shia-arab-world-and
- -iran
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Day After Election 2026: A Week to Week Political Roundtable S
- pecial
-DTSTART:20261105T023000Z
-DTEND:20261105T043000Z
-DTSTAMP:20261101T124323Z
-UID:ab8fdaad-6983-5a72-a065-028b1d9f376a
-DESCRIPTION:It’s the day after the 2026 midterms\, when control of Congr
- ess—and the fate of the president’s agenda—is at stake. Also to be d
- ecided are who sits in the California governor’s seat\, who succeeds Nan
- cy Pelosi in the House of Representatives\, and numerous other offices and
-  ballot measures near and far.\nJoin us for an expert panel discussion of 
- what happened\, why it happened\, and what might happen next.\n\nMore info
-  & tickets: https://www.commonwealthclub.org/events/2026-11-04/day-after-e
- lection-2026-week-week-political-roundtable-special
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
- torium\, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-04/day-after-election-
- 2026-week-week-political-roundtable-special
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Richard Louv on Noticing: Intimate Encounters with the Natural Wor
- ld
-DTSTART:20261106T013000Z
-DTEND:20261106T033000Z
-DTSTAMP:20261101T124323Z
-UID:3bd27163-8443-5678-832b-d07be2569b4a
-DESCRIPTION:What does it mean to truly notice the world around you? In an 
- age of distraction\, climate anxiety\, and accelerating disconnection from
-  the natural world\, author Richard Louv invites us to slow down\, open ou
- r senses\, and rediscover the living world just outside our doors\, and to
-  find in that connection a source of hope and a reason to act.\n\nMore inf
- o & tickets: https://www.commonwealthclub.org/events/2026-11-05/richard-lo
- uv-noticing-intimate-encounters-natural-world
-LOCATION:The Commonwealth Club of California\, Toni Rembe Rock Auditorium
- \, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-05/richard-louv-notici
- ng-intimate-encounters-natural-world
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Melissa  King: The Girl Who Became King
-DTSTART:20261106T020000Z
-DTEND:20261106T040000Z
-DTSTAMP:20261101T124323Z
-UID:0743b5f8-c6a1-59a1-834d-61b5c20d04a5
-DESCRIPTION:From James Beard award-winning chef\, author and television pe
- rsonality Melissa King comes an intimate\, captivating memoir about family
- \, food and finding her voice as a queer Chinese American chef: “Embraci
- ng my love of food has empowered me to embrace every layer of who I am: my
-  Chinese heritage\, my American upbringing\, and all the parts of me that 
- felt too much and not enough. When I chose myself\, I set her free. Just m
- e. The girl who became king.”\n\nMore info & tickets: https://www.common
- wealthclub.org/events/2026-11-05/melissa-king-girl-who-became-king
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
- torium\, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-05/melissa-king-girl-w
- ho-became-king
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
-DTSTART:20261106T023000Z
-DTEND:20261106T043000Z
-DTSTAMP:20261101T124323Z
-UID:ee054dbe-641a-518a-b8ab-0f0fd3d3161b
-DESCRIPTION:Are you a person who never tires of talking or thinking about 
- philosophical\, scientific or religious theories? Are you interested in ps
- ychological insights\, or attempts at such insights\, into human life? The
- re are many who would insist that being realistic about human life means y
- ou should ignore such fundamental questions—starting around the time the
-  ink dries on your diploma. But it is unrealistic to ignore the fundamenta
- l explanatory concepts that underlie each successful human civilization—
- concepts that sometimes help and sometimes hinder us in our pursuit of hap
- piness.\n\nMore info & tickets: https://www.commonwealthclub.org/events/20
- 26-11-05/imperfect-circles-discussion-group-orinda-library
-LOCATION:Orinda Public Library\, 26 Orinda Way\, Orinda\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-05/imperfect-circles-d
- iscussion-group-orinda-library
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bryant Lin: An Exploration of Living When You Are Dying
-DTSTART:20261110T013000Z
-DTEND:20261110T033000Z
-DTSTAMP:20261101T124323Z
-UID:44633cb6-86c8-5559-9ef3-4e0fa25aef3d
-DESCRIPTION:Join us as a leading researcher and cancer advocate distills t
- he lessons for living that he’s learned as a doctor and as a patient\, a
- fter he was diagnosed with his own terminal illness.\n\nMore info & ticket
- s: https://www.commonwealthclub.org/events/2026-11-09/bryant-lin-explorati
- on-living-when-you-are-dying
+SUMMARY:Media as Civic Infrastructure: Building the Culture and Communitie
+ s We Need
+DTSTART:20261202T013000Z
+DTEND:20261202T033000Z
+DTSTAMP:20261202T011725Z
+UID:db8db3ff-b842-5c06-9e67-603b37a681c1
+DESCRIPTION:What if we understood local media not simply as a source of ne
+ ws and information\, but as essential civic infrastructure? At a moment wh
+ en local journalism is shrinking\, public trust is eroding\, and communiti
+ es are increasingly disconnected\, we need to rethink the role media plays
+  in the places we call home. A healthy civic life depends on more than inf
+ ormed residents. It depends on people feeling connected to one another\, s
+ eeing themselves and their communities represented\, having opportunities 
+ to participate in public life\, and developing a shared sense of belonging
+  and possibility.\n\nMore info & tickets: https://www.commonwealthclub.org
+ /events/2026-12-01/media-civic-infrastructure-building-culture-and-communi
+ ties-we-need
 LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock A
  uditorium\, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-09/bryant-lin-explorat
- ion-living-when-you-are-dying
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Future of Public Media\, with Paula Kerger and Michael Isip
-DTSTART:20261110T020000Z
-DTEND:20261110T040000Z
-DTSTAMP:20261101T124323Z
-UID:d50d0211-43ff-5a72-9919-92596d85903f
-DESCRIPTION:For generations\, public broadcasting has been America’s lar
- gest classroom and most trusted source of information—a vital pillar of 
- a well-informed democracy. But things are shifting fast. Media is more fra
- gmented than ever\, streaming giants keep changing their business models\,
-  and funding battles are ongoing. \nIn this ever-changing environment\, h
- ow will public media evolve to deliver on its mission to educate\, inspire
- \, and unite?\n\nMore info & tickets: https://www.commonwealthclub.org/eve
- nts/2026-11-09/future-public-media-paula-kerger-and-michael-isip
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
- torium\, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-09/future-public-media
- -paula-kerger-and-michael-isip
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Governor Sarah Huckabee Sanders
-DTSTART:20261112T200000Z
-DTEND:20261112T220000Z
-DTSTAMP:20261101T124323Z
-UID:564ddb38-eba3-5a2f-88f5-317f9ec49917
-DESCRIPTION:After serving as press secretary in the first Trump administra
- tion\, Sarah Huckabee Sanders returned to her native Arkansas with her fam
- ily and a bold vision for change. As she ran for office for the first time
- \, she spoke directly to the issues that matter most to everyday Arkansans
- : education\, lower taxes\, jobs and public safety. She says her approach 
- is simple: Name the problem\, find the solution\, take action.\n\nMore inf
- o & tickets: https://www.commonwealthclub.org/events/2026-11-12/governor-s
- arah-huckabee-sanders
-LOCATION:Commonwealth Club World Affairs of California
-URL:https://www.commonwealthclub.org/events/2026-11-12/governor-sarah-huck
- abee-sanders
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The World of Fungi: From Forest to Table
-DTSTART:20261113T013000Z
-DTEND:20261113T033000Z
-DTSTAMP:20261101T124323Z
-UID:8b7427de-adb5-5c33-bd6c-7e4284363f2e
-DESCRIPTION:With this program\, enjoy a mushroom-centric wild-grazing boar
- d\, allowing participants to taste and experience fungi in a delicious\, a
- pproachable way.\nJoin us for an immersive exploration of the fascinating 
- world of fungi—where ecology\, culture and cuisine intersect.\n\nMore in
- fo & tickets: https://www.commonwealthclub.org/events/2026-11-12/world-fun
- gi-forest-table
-LOCATION:The Commonwealth Club of California\, Toni Rembe Rock Auditorium
- \, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-12/world-fungi-forest-
- table
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UC Berkeley’s Saira Mohamed on “What a Country Owes Its Soldie
- rs”
-DTSTART:20261117T013000Z
-DTEND:20261117T033000Z
-DTSTAMP:20261101T124323Z
-UID:33291184-74d0-5f71-bb53-4d937d63646b
-DESCRIPTION:American leaders endlessly profess their admiration for milita
- ry service members. But according to UC Berkeley law professor Saira Moham
- ed\, these effusive declarations hardly comport with reality. Soldiers rec
- eive shoddy equipment and inadequate medical care\; they are ordered to co
- mmit crimes and deployed to illegal wars. Such treatment\, she writes\, is
-  rarely recognized for what it is: a violation of the duty owed to soldier
- s by their government.\n\nMore info & tickets: https://www.commonwealthclu
- b.org/events/2026-11-16/uc-berkeleys-saira-mohamed-what-country-owes-its-s
- oldiers
-LOCATION:Commonwealth Club World Affairs of California\, Third Floor\, San
-  Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-16/uc-berkeleys-saira-
- mohamed-what-country-owes-its-soldiers
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ben Buchanan: Superintelligence\, Superpowers\, and the Fate of th
- e World
-DTSTART:20261117T023000Z
-DTEND:20261117T043000Z
-DTSTAMP:20261101T124323Z
-UID:3824d905-ffc4-5f66-b12c-b47fb8c18e01
-DESCRIPTION:The first person to serve as the White House special advisor f
- or artificial intelligence comes to us with a message about the choices we
-  as a country will have to make about AI.\n\nMore info & tickets: https://
- www.commonwealthclub.org/events/2026-11-16/ben-buchanan-superintelligence-
- superpowers-and-fate-world
-LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock A
- uditorium\, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-16/ben-buchanan-superi
- ntelligence-superpowers-and-fate-world
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Distinguished Citizens Awards Annual Gala 2026
-DTSTART:20261118T010000Z
-DTEND:20261118T030000Z
-DTSTAMP:20261101T124323Z
-UID:c571b8ea-ccc5-5f5c-baa0-b9cc4b840349
-DESCRIPTION:The 38th Commonwealth Club World Affairs' Distinguished Citize
- ns Awards Annual Gala 2026 will celebrate visionary leaders whose innovati
- on\, generosity and commitment to the public good are shaping a brighter f
- uture for our communities.\n\nMore info & tickets: https://www.commonwealt
- hclub.org/events/2026-11-17/distinguished-citizens-awards-annual-gala-2026
-LOCATION:The Fairmont Hotel\, 950 Mason St.\, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-17/distinguished-citiz
- ens-awards-annual-gala-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Humanist Review of AI: Abundance & Scarcity
-DTSTART:20261119T040000Z
-DTEND:20261119T060000Z
-DTSTAMP:20261101T124323Z
-UID:44ab1a0c-7a9b-5268-b67f-a185c336e36f
-DESCRIPTION:What becomes scarce when intelligence is abundant? Artificial 
- intelligence promises a new era of abundance—but how will it deliver on 
- that promise? And what impact will abundance have on how our society works
- ?\nThis event marks the publication of the second issue of The Humanist Re
- view of AI\, a new journal of ideas funded by Microsoft AI that explores t
- hese questions. \nFor more\, visit the Humanist Review of AI's website. 
- \nAbout the Speakers\n\nMore info & tickets: https://www.commonwealthclub.
- org/events/2026-11-18/humanist-review-ai-abundance-scarcity
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
- torium\, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-18/humanist-review-ai-
- abundance-scarcity
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Machine-Mediated Economy: When AI Becomes the Interface to Eve
- rything
-DTSTART:20261120T013000Z
-DTEND:20261120T033000Z
-DTSTAMP:20261101T124323Z
-UID:a538b0ee-cdf9-55e9-abe3-27ca6624b10e
-DESCRIPTION:We’re entering an economy where AI increasingly sits between
-  people and the companies\, products and services they choose. Discovery\,
-  evaluation\, comparison and eventually transactions are moving inside AI.
-  \nWhat happens when your customer’s AI talks to your company’s AI be
- fore the customer ever talks to you? We’ll explore what this shift means
-  for business and markets\, along with what Toby Corey's team is learning 
- firsthand building BrandCapsule\, an AI discovery intelligence company.\nA
- bout the Speakers\n\nMore info & tickets: https://www.commonwealthclub.org
- /events/2026-11-19/machine-mediated-economy-when-ai-becomes-interface-ever
- ything
-LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock A
- uditorium\, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-19/machine-mediated-ec
- onomy-when-ai-becomes-interface-everything
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Defending Taiwan: How to Avoid War with China
-DTSTART:20261120T030000Z
-DTEND:20261120T050000Z
-DTSTAMP:20261101T124323Z
-UID:e3518647-48ce-5c0b-a009-f2c3583b931c
-DESCRIPTION:Dr. Eyck Freymann argues that whether war happens between the 
- United States and China depends on choices being made right now—in Washi
- ngton\, Beijing and Taipei. In Defending Taiwan\, Dr. Freymann presents th
- e first integrated strategy to honorably deter war with China over Taiwan.
-  \n\nMore info & tickets: https://www.commonwealthclub.org/events/2026-11
- -19/defending-taiwan-how-avoid-war-china
-LOCATION:Dominican University\, The Creekside Room\, San Rafael\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-19/defending-taiwan-ho
- w-avoid-war-china
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sheba Shobashini: How to Resist Adopting a Spiritual Inferiority C
- omplex
-DTSTART:20261201T020000Z
-DTEND:20261201T040000Z
-DTSTAMP:20261101T124323Z
-UID:5e6fb0b3-7952-56d6-9e00-ed3839c2b6cd
-DESCRIPTION:One of the most persistent and pernicious problems caused by p
- atriarchal cultures is the internalization of inferiority in the socially 
- powerless. \n\nMore info & tickets: https://www.commonwealthclub.org/even
- ts/2026-11-30/sheba-shobashini-how-resist-adopting-spiritual-inferiority-c
- omplex
-LOCATION:The Commonwealth Club of California\, Taube Family Auditorium\, S
- an Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-11-30/sheba-shobashini-ho
- w-resist-adopting-spiritual-inferiority-complex
+URL:https://www.commonwealthclub.org/events/2026-12-01/media-civic-infrast
+ ructure-building-culture-and-communities-we-need
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Intersection of Art Therapy and Spiritual Enlightenment: An En
  gineer’s Perspective!
 DTSTART:20261203T013000Z
 DTEND:20261203T033000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:4b119d9d-7c14-5f3a-a822-27c33c239973
 DESCRIPTION:Rob Mintz\, chief curator at the Asian Art Museum and artist N
  ick Dong explore the intersections of art\, technology and Buddhist awaken
@@ -374,7 +58,7 @@ SUMMARY:Michael Mondavi Biography Book Launch—Deals Drama Drive: Michael
   Mondavi and the Making of Napa Valley
 DTSTART:20261203T020000Z
 DTEND:20261203T040000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:05614b1a-281e-592b-82df-32619e70e295
 DESCRIPTION:Today\, California’s wine industry creates about $84 billion
   in economic activity in the state\, supporting hundreds of thousands of j
@@ -393,7 +77,7 @@ SUMMARY:50 Years of Mother Jones\, with Adam Hochschild and Monika Bauerle
  in
 DTSTART:20261204T020000Z
 DTEND:20261204T040000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:aed1a06a-4eb8-5d35-ba60-217e671657df
 DESCRIPTION:San Francisco has a rich journalism history that includes bein
  g home to the nation’s first investigative news organization\, Mother Jo
@@ -411,7 +95,7 @@ BEGIN:VEVENT
 SUMMARY:Imperfect Circles Discussion Group at the Orinda Library
 DTSTART:20261204T023000Z
 DTEND:20261204T043000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:e333f10d-6a49-500c-8f85-43996e20bed6
 DESCRIPTION:Are you a person who never tires of talking or thinking about 
  philosophical\, scientific or religious theories? Are you interested in ps
@@ -431,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:‘The Second Life of Freddie Nole’: Documentary Screening
 DTSTART:20261204T030000Z
 DTEND:20261204T050000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:fba8be44-ddd8-58af-842a-15e75b912976
 DESCRIPTION:The Second Life of Freddie Nole is a short documentary film th
  at follows Freddie\, a magnetic and deeply compassionate man\, who spends 
@@ -451,7 +135,7 @@ BEGIN:VEVENT
 SUMMARY:Venture Philanthropy Leader Jim Bildner: Turning Hope Into Action
 DTSTART:20261205T020000Z
 DTEND:20261205T040000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:1a290e4e-e53d-550f-af76-4496879ff6d7
 DESCRIPTION:In a world full of seemingly endless challenges\, one human ch
  aracteristic separates those who only see the world’s flaws from those w
@@ -465,28 +149,28 @@ URL:https://www.commonwealthclub.org/events/2026-12-04/venture-philanthrop
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:‘Steal This Story\, Please!’ Film Screening and Q&A with Amy G
- oodman and Tia Lessin
+ oodman and Carl Deal
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
-DTSTAMP:20261101T124323Z
-UID:36cf7b4c-abd7-55aa-9255-b15062e92e7c
+DTSTAMP:20261202T011725Z
+UID:997c2861-0590-5958-b70e-1f7610c985fa
 DESCRIPTION:Fiercely independent journalist Amy Goodman has spent three de
  cades holding the powerful to account\, reporting from war zones and the D
  emocracy Now! newsroom. Taking on politicians\, CEOs and riot police\, Goo
  dman has reported some of the most urgent and underreported stories of our
   time. \n\nMore info & tickets: https://www.commonwealthclub.org/events/2
- 026-12-05/steal-story-please-film-screening-and-qa-amy-goodman-and-tia-les
- sin
+ 026-12-05/steal-story-please-film-screening-and-qa-amy-goodman-and-carl-de
+ al
 LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
  torium\, San Francisco\, CA
 URL:https://www.commonwealthclub.org/events/2026-12-05/steal-story-please-
- film-screening-and-qa-amy-goodman-and-tia-lessin
+ film-screening-and-qa-amy-goodman-and-carl-deal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nicholas Bagley: How Legal Reformers Accidentally Broke America
 DTSTART:20261208T013000Z
 DTEND:20261208T033000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:af9dfa8b-96be-5889-9765-9a6e04deb77b
 DESCRIPTION:From the left\, right and center\, many Americans would agree 
  that American government is broken. The country that built the national hi
@@ -504,66 +188,44 @@ SUMMARY:Fed Up: What Evolution Reveals about Food\, Diet\, Health and Eati
  ng Well
 DTSTART:20261208T020000Z
 DTEND:20261208T040000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:4cfb0314-a414-5506-afe9-a789864569b1
-DESCRIPTION:How many times a day do you ask the question\, “What should 
- I eat?” Are you confused and overwhelmed by the thousands of factory-mad
- e foods supermarkets sell? Or the abundance of diets (paleo\, Mediterranea
- n\, low-fat\, low-carb\, low-calorie\, intermittent fasting\, vegan\, vege
- tarian\, carnivore) claimed to optimize your health and manage your weight
- ? \n\nMore info & tickets: https://www.commonwealthclub.org/events/2026-1
- 2-07/fed-what-evolution-reveals-about-food-diet-health-and-eating-well
+DESCRIPTION:Appetizers prepared by United States Coast Guard culinary stud
+ ents.\nHow many times a day do you ask the question\, “What should I eat
+ ?” Are you confused and overwhelmed by the thousands of factory-made foo
+ ds supermarkets sell? Or the abundance of diets (paleo\, Mediterranean\, l
+ ow-fat\, low-carb\, low-calorie\, intermittent fasting\, vegan\, vegetaria
+ n\, carnivore) claimed to optimize your health and manage your weight? \n
+ \nMore info & tickets: https://www.commonwealthclub.org/events/2026-12-07/
+ fed-what-evolution-reveals-about-food-diet-health-and-eating-well
 LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock A
  uditorium\, San Francisco\, CA
 URL:https://www.commonwealthclub.org/events/2026-12-07/fed-what-evolution-
  reveals-about-food-diet-health-and-eating-well
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Reading Californians Book Discussion: ‘A Greek Tragedy\,’ by J
- eanne Carstensen
+SUMMARY:Reading Californians: Jeanne Carstensen’s A Greek Tragedy—A De
+ adly Shipwreck During Europe’s 2015 Refugee Crisis
 DTSTART:20261209T010000Z
 DTEND:20261209T030000Z
-DTSTAMP:20261101T124323Z
-UID:2af36611-9a23-5aa5-aaec-fc64a88cb1bd
-DESCRIPTION:2026 California Book Awards silver medalist in nonfiction Jean
- ne Carstensen will join us via Zoom for a discussion of her book A Greek T
- ragedy. With all of the other catastrophes\, wars and natural disasters in
-  our current world\, we tend to forget about the largest refugee crisis in
-  Europe since World War II. \n\nMore info & tickets: https://www.commonwe
- althclub.org/events/2026-12-08/reading-californians-book-discussion-greek-
- tragedy-jeanne-carstensen
+DTSTAMP:20261202T011725Z
+UID:21dcb500-299d-59aa-b8a4-cd492ddba80e
+DESCRIPTION:In 2015\, Europe faced its largest refugee crisis since World 
+ War II. Hundreds of thousands of people fled war\, persecution and hardshi
+ p\, risking their lives in search of safety. For many\, that journey meant
+  crossing the dangerous waters between Turkey and Greece.\n\nMore info & t
+ ickets: https://www.commonwealthclub.org/events/2026-12-08/reading-califor
+ nians-jeanne-carstensens-greek-tragedy-deadly-shipwreck-during
 LOCATION:Commonwealth Club World Affairs of California
 URL:https://www.commonwealthclub.org/events/2026-12-08/reading-californian
- s-book-discussion-greek-tragedy-jeanne-carstensen
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Novelist & the Economist: Kim Stanley Robinson and John Fuller
- ton on the Story We Need Next
-DTSTART:20261209T013000Z
-DTEND:20261209T033000Z
-DTSTAMP:20261101T124323Z
-UID:49bd130d-9216-514b-ba51-1746278eb0b1
-DESCRIPTION:A novelist and an economist walk into a bar. Outside\, the wor
- ld is in polycrisis.\nOne of them spent 20 years in the belly of the beast
- \, becoming the second youngest managing director in JPMorgan's history\, 
- followed by a two-decade search after a close encounter with 9/11. The oth
- er has spent four decades writing novels set on Mars\, in a flooded New Yo
- rk\, and inside a ministry created to speak for generations not yet born. 
- You might expect the banker to bring the hard facts and the novelist the i
- magination. On this evening\, it may run the other way.\n\nMore info & tic
- kets: https://www.commonwealthclub.org/events/2026-12-08/novelist-economis
- t-kim-stanley-robinson-and-john-fullerton-story-we-need-next
-LOCATION:The Commonwealth Club of California\, Toni Rembe Rock Auditorium
- \, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-12-08/novelist-economist-
- kim-stanley-robinson-and-john-fullerton-story-we-need-next
+ s-jeanne-carstensens-greek-tragedy-deadly-shipwreck-during
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Daniel Swain: 2026 Stephen Schneider Award for Outstanding Climate
   Science Communication
 DTSTART:20261209T020000Z
 DTEND:20261209T040000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:4b52db21-1d16-5b1a-8c1c-7a3c61afc07a
 DESCRIPTION:Have questions about weather and climate? Daniel Swain has ans
  wers. Swain’s research on “hydroclimate whiplash”—the extreme swi
@@ -582,11 +244,33 @@ URL:https://www.commonwealthclub.org/events/2026-12-08/daniel-swain-2026-s
  tephen-schneider-award-outstanding-climate-science
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Novelist & the Economist: Kim Stanley Robinson and John Fuller
+ ton on the Story We Need Next
+DTSTART:20261209T030000Z
+DTEND:20261209T050000Z
+DTSTAMP:20261202T011725Z
+UID:49bd130d-9216-514b-ba51-1746278eb0b1
+DESCRIPTION:A novelist and an economist walk into a bar. Outside\, the wor
+ ld is in polycrisis.\nOne of them spent 20 years in the belly of the beast
+ \, becoming the second youngest managing director in JPMorgan’s history
+ \, followed by a two-decade search after a close encounter with 9/11. The 
+ other has spent four decades writing novels set on Mars\, in a flooded New
+  York\, and inside a ministry created to speak for generations not yet bor
+ n. You might expect the banker to bring the hard facts and the novelist th
+ e imagination. On this evening\, it may run the other way.\n\nMore info & 
+ tickets: https://www.commonwealthclub.org/events/2026-12-08/novelist-econo
+ mist-kim-stanley-robinson-and-john-fullerton-story-we-need-next
+LOCATION:The Commonwealth Club of California\, Toni Rembe Rock Auditorium
+ \, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2026-12-08/novelist-economist-
+ kim-stanley-robinson-and-john-fullerton-story-we-need-next
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Learning Through Place: How Schools Can Catalyze Community and Env
  ironmental Change
 DTSTART:20261210T013000Z
 DTEND:20261210T033000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:7297e5c6-b1b6-57c4-b4d8-dc7142395c1f
 DESCRIPTION:What if schools were not just places where students learn abou
  t the world\, but places where they actively help shape the communities ar
@@ -602,26 +286,49 @@ URL:https://www.commonwealthclub.org/events/2026-12-09/learning-through-pl
  ace-how-schools-can-catalyze-community-and-environmental
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Holiday Mixer 2026
-DTSTART:20261212T010000Z
-DTEND:20261212T030000Z
-DTSTAMP:20261101T124323Z
-UID:97df8a96-5085-5902-a820-35f3647eea5b
-DESCRIPTION:You are cordially invited to an evening of holiday cheers\, sp
- irits and more at our annual Holiday Mixer. Co-presidents and Co-CEOs Glor
- ia Duffy and Phillip Yun will announce what exciting things await us in 20
- 27 at Commonwealth Club World Affairs. Be in the know—learn about the pr
- ograms the Club offers to its members.\n\nMore info & tickets: https://www
- .commonwealthclub.org/events/2026-12-11/holiday-mixer-2026
+SUMMARY:Neil Ruiz With Dion Lim on Everyday Americans: Asians in the U.S. 
+ Today
+DTSTART:20261210T020000Z
+DTEND:20261210T040000Z
+DTSTAMP:20261202T011725Z
+UID:601e7906-c3fb-5d7d-885b-4dc6987411f1
+DESCRIPTION:Pew Research Center’s mission for more than a quarter centur
+ y has been to “allow the voices of the people to be heard.” In 2022-23
+ \, the Center undertook the largest survey ever of Americans of Asian ance
+ stry. Now 24 million strong\, this transformative population is the fastes
+ t growing racial or ethnic group in the United States. Everyday Americans:
+  Asians in the U.S. Today is the culmination of the Center’s expansive m
+ ultiyear initiative to make Americans of Asian ancestry more visible and u
+ nderstood.\n\nMore info & tickets: https://www.commonwealthclub.org/events
+ /2026-12-09/neil-ruiz-dion-lim-everyday-americans-asians-us-today
 LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
  torium\, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2026-12-11/holiday-mixer-2026
+URL:https://www.commonwealthclub.org/events/2026-12-09/neil-ruiz-dion-lim-
+ everyday-americans-asians-us-today
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Holiday Mixer at the Club 2026: Music\, Art\, Bites and Bevs
+DTSTART:20261212T020000Z
+DTEND:20261212T040000Z
+DTSTAMP:20261202T011725Z
+UID:44e22eeb-7d69-5a90-b321-22e1b0215260
+DESCRIPTION:You are cordially invited to an evening of holiday cheer\, goo
+ d company\, and great music at our annual Holiday Mixer. Co-presidents and
+  Co-CEOs Gloria Duffy and Philip Yun will announce what exciting things aw
+ ait us in 2027 at Commonwealth Club World Affairs. Be in the know and lear
+ n about all the great programs the Club offers its members. \n\nMore info
+  & tickets: https://www.commonwealthclub.org/events/2026-12-11/holiday-mix
+ er-club-2026-music-art-bites-and-bevs
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
+ torium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2026-12-11/holiday-mixer-club-
+ 2026-music-art-bites-and-bevs
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Out of the Darkness: Rediscovering Classic Swedish Literature
 DTSTART:20261215T020000Z
 DTEND:20261215T040000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:43f125b3-2ebd-516a-8b1a-4a9f4662840b
 DESCRIPTION:Join Vendela Vida\, David Katznelson\, and Ulf Olsson to celeb
  rate their recent anthology of Swedish fiction\, Out of the Darkness: Clas
@@ -638,7 +345,7 @@ SUMMARY:The Quantum Threat: What Happens When Our Digital Locks Stop Worki
  ng
 DTSTART:20261216T020000Z
 DTEND:20261216T040000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:c27f4f1c-dbec-59b8-a751-d661d4eb7259
 DESCRIPTION:We rely on encryption every day\, usually without thinking abo
  ut it. It protects our bank accounts\, medical records\, government system
@@ -657,7 +364,7 @@ SUMMARY:The Longevity Trap: Why the Obsessive Pursuit of Longevity Is Maki
  ng Us Sick—and How to Actually Live Well
 DTSTART:20261217T013000Z
 DTEND:20261217T033000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:55d68481-bfed-5acd-aa7b-07beaba16aab
 DESCRIPTION:What if the obsessive pursuit of health's itself making us sic
  k? \nThe global wellness economy is booming: biometric wearables\, longev
@@ -676,7 +383,7 @@ SUMMARY:Should Huckleberry Finn Be Banned from Our Schools — For Its Own
   Good?
 DTSTART:20261217T020000Z
 DTEND:20261217T040000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:0dc43027-35ec-5031-b44a-b60f9033ab9c
 DESCRIPTION:The Adventures of Huckleberry Finn has been in trouble almost 
  from the moment Mark Twain published it\, first in Britain in 1884 and the
@@ -694,7 +401,7 @@ BEGIN:VEVENT
 SUMMARY:Jon Haveman: The Economics of Immigration
 DTSTART:20261218T023000Z
 DTEND:20261218T043000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:35cfbee1-ca3e-5911-a966-4d90eb7f7093
 DESCRIPTION:Masked troops of ICE and CBP are scooping up immigrants\, occa
  sionally shooting or beating one or two. Is this good policy? \nImmigrati
@@ -710,19 +417,40 @@ URL:https://www.commonwealthclub.org/events/2026-12-17/jon-haveman-economi
  cs-immigration
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Michael Shellenberger and Alex Gutentag: The Left's War on Reality
+SUMMARY:AI and the Economy\, with SF Fed’s Mary C. Daly
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+DTSTAMP:20261202T011725Z
+UID:8a8c9098-e3ba-5d04-88d3-4934cbdbce20
+DESCRIPTION:Mary C. Daly is president and chief executive officer of the F
+ ederal Reserve Bank of San Francisco. In that capacity\, she serves the Tw
+ elfth Federal Reserve District in setting monetary policy. Prior to that\,
+  President Daly was the executive vice president and director of research 
+ at the San Francisco Fed\, which she joined in 1996. \nJoin us for a disc
+ ussion on the economic implications of artificial intelligence and how it 
+ might impact productivity\, employment and growth.\n\nMore info & tickets:
+  https://www.commonwealthclub.org/events/2027-01-06/ai-and-economy-sf-feds
+ -mary-c-daly
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
+ torium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-01-06/ai-and-economy-sf-f
+ eds-mary-c-daly
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Michael Shellenberger and Alex Gutentag: The Left’s War on Reali
+ ty
 DTSTART:20270108T013000Z
 DTEND:20270108T033000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:0667bb93-4e86-5cbe-8232-f8c97c2f4cc7
-DESCRIPTION:In The Left's War on Reality\, Michael Shellenberger and Alex 
- Gutentag\, two former progressives\, delve into the unsettling truth behin
- d the left’s policies. What they uncover is far more troubling than mere
-  unintended consequences. Through nine meticulously researched case studie
- s\, they reveal a shocking conclusion: the destruction caused by the left 
- isn’t accidental—it’s deliberate.\n\nMore info & tickets: https://ww
- w.commonwealthclub.org/events/2027-01-07/michael-shellenberger-and-alex-gu
- tentag-lefts-war-reality-0
+DESCRIPTION:In The Left’s War on Reality\, Michael Shellenberger and Ale
+ x Gutentag\, two former progressives\, delve into the unsettling truth beh
+ ind the left’s policies. What they uncover is far more troubling than me
+ re unintended consequences. Through nine meticulously researched case stud
+ ies\, they reveal a shocking conclusion: the destruction caused by the lef
+ t isn’t accidental—it’s deliberate.\n\nMore info & tickets: https://
+ www.commonwealthclub.org/events/2027-01-07/michael-shellenberger-and-alex-
+ gutentag-lefts-war-reality-0
 LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
  torium\, San Francisco\, CA
 URL:https://www.commonwealthclub.org/events/2027-01-07/michael-shellenberg
@@ -733,7 +461,7 @@ SUMMARY:Chinese Americans: The Most Litigious\, Civilly Disobedient Americ
  ans
 DTSTART:20270115T013000Z
 DTEND:20270115T033000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:20066943-9be2-58bd-ab2e-5f73f5361196
 DESCRIPTION:David Y. Lei\, born in Taiwan\, immigrated to the United State
  s in 1956. He began his career as a social worker in San Francisco’s Chi
@@ -754,7 +482,7 @@ SUMMARY:From Cyberselfish to the Nerd Reich: The Rise of Radical Silicon V
  alley
 DTSTART:20270115T023000Z
 DTEND:20270115T043000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:ddf77ab9-c8f6-5dd0-8e97-80838111f91d
 DESCRIPTION:Paulina Borsook’s work Cyberselfish—now in a current print
  ing\, has been rediscovered as "accidental prophecy"—has been called a s
@@ -772,7 +500,7 @@ SUMMARY:Robert Alter: The Language of Fiction\, the Craft of Writing and t
  he Pleasures of Reading
 DTSTART:20270120T013000Z
 DTEND:20270120T033000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:661ec0f4-df64-5d0a-8347-365aa8c3ceb8
 DESCRIPTION:What distinguishes the prose of great novels? How have celebra
  ted novelists shaped language into a lasting source of insight and aesthet
@@ -786,11 +514,53 @@ URL:https://www.commonwealthclub.org/events/2027-01-19/robert-alter-langua
  ge-fiction-craft-writing-and-pleasures-reading
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:MythBusters’ Adam Savage on Finding Joy in Making Things
+DTSTART:20270120T020000Z
+DTEND:20270120T040000Z
+DTSTAMP:20261202T011725Z
+UID:1678240c-0a40-5503-bce8-b1dffefaf37a
+DESCRIPTION:Former "MythBusters" co-host Adam Savage has been described as
+  “a master maker\,” “a nerd’s nerd\,” and “somebody who blows 
+ stuff up.” In his 2020 book Every Tool’s a Hammer\, he writes: “Ther
+ e was something special in the marriage between the structure of my brain 
+ and what I could do with my hands. When I made stuff\, the world made sens
+ e to me. It felt like my superpower.”\nSavage first used that superpower
+  in the special effects industry\, working on films like Star Wars: Episod
+ e I – The Phantom Menace\, Galaxy Quest\, and the Matrix sequels.\n\nMor
+ e info & tickets: https://www.commonwealthclub.org/events/2027-01-19/mythb
+ usters-adam-savage-finding-joy-making-things
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
+ torium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-01-19/mythbusters-adam-sa
+ vage-finding-joy-making-things
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:‘Where You Find Me’ Film Screening and Q&A
+DTSTART:20270122T020000Z
+DTEND:20270122T040000Z
+DTSTAMP:20261202T011725Z
+UID:8cec9402-429b-5cbe-b376-ccd7b8fde1e3
+DESCRIPTION:Where You Find Me is a short film directed by Jen Tocquigny th
+ at follows Betty Ann Bruno’s journey working as a Munchkin in The Wizard
+  of Oz to finding her way back to her family’s roots.\nAfter her family 
+ moved away from Hollywood\, her path was marked by many pivotal moments th
+ at shaped her career. Betty Ann took a job in the CIA\, went through a per
+ iod of civic activism in Oakland\, then an eventual run for City Council. 
+ She went on to become a three-time Emmy Award-winning KTVU reporter—one 
+ of the first broadcast positions for Asian-American women.\n\nMore info & 
+ tickets: https://www.commonwealthclub.org/events/2027-01-21/where-you-find
+ -me-film-screening-and-qa
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
+ torium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-01-21/where-you-find-me-f
+ ilm-screening-and-qa
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Little-Known (and Shocking) Revelations About the Character and Co
  nduct of America’s Presidents
 DTSTART:20270126T020000Z
 DTEND:20270126T040000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:2ad32ccb-c57d-5982-90b3-437bf4b8d3a2
 DESCRIPTION:How do scholars and experts rate the presidents? Who was smart
  \, and who was not? Who was inept or corrupt?\n\nMore info & tickets: http
@@ -805,7 +575,7 @@ BEGIN:VEVENT
 SUMMARY:Nico Perrino: Free Speech Generation
 DTSTART:20270127T013000Z
 DTEND:20270127T033000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:95c4348b-8521-597a-8dcc-bc1f409c4a9a
 DESCRIPTION:Learn about the men and women who transformed America’s Firs
  t Amendment from an unfulfilled promise into the world’s strongest prote
@@ -821,7 +591,7 @@ SUMMARY:NPR’s Emily Feng on How China’s Repression Fueled a Militant M
  ovement…In Syria
 DTSTART:20270127T013000Z
 DTEND:20270127T033000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:0cdb34e0-5a9e-55c4-942d-ee002253ddcd
 DESCRIPTION:What drove a few thousand men and women from the deserts and c
  ities of western China to the front lines of Syria’s war? In her new boo
@@ -839,43 +609,132 @@ URL:https://www.commonwealthclub.org/events/2027-01-26/nprs-emily-feng-how
  -chinas-repression-fueled-militant-movementin-syria
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vladimir Alexandrov: Imperial Russian Support for the Union During
-  the Civil War
-DTSTART:20270209T013000Z
-DTEND:20270209T033000Z
-DTSTAMP:20261101T124323Z
-UID:b18ef721-06bb-53af-bb02-129d6d883a1a
-DESCRIPTION:In 1863\, as the Civil War raged\, Russian warships suddenly a
- ppeared in New York and San Francisco\, sparking celebrations across the N
- orth and raising hopes that Russia might support the United States should 
- Britain and France recognize the Confederacy.\n\nMore info & tickets: http
- s://www.commonwealthclub.org/events/2027-02-08/vladimir-alexandrov-imperia
- l-russian-support-union-during-civil-war
-LOCATION:The Commonwealth Club of California\, Toni Rembe Rock Auditorium
- \, San Francisco\, CA
-URL:https://www.commonwealthclub.org/events/2027-02-08/vladimir-alexandrov
- -imperial-russian-support-union-during-civil-war
+SUMMARY:ProPublica\, Stanford and UC Berkeley on the Influence of Fossil F
+ uel Funding in Academia
+DTSTART:20270128T020000Z
+DTEND:20270128T040000Z
+DTSTAMP:20261202T011725Z
+UID:39e78487-c3bf-5356-9427-660c4bab0353
+DESCRIPTION:The fossil fuel industry uses its immense profits to further i
+ ts own interests—essentially\, to slow the transition away from coal\, o
+ il\, and gas—in many sectors\, including the nation’s elite universiti
+ es and top-tier climate science research programs.\n\nMore info & tickets:
+  https://www.commonwealthclub.org/events/2027-01-27/propublica-stanford-an
+ d-uc-berkeley-influence-fossil-fuel-funding-academia
+LOCATION:The Commonwealth Club of California\, Taube Family Auditorium\, S
+ an Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-01-27/propublica-stanford
+ -and-uc-berkeley-influence-fossil-fuel-funding-academia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Josh Zoffer: U.S. vs. China
+DTSTART:20270203T020000Z
+DTEND:20270203T040000Z
+DTSTAMP:20261202T011725Z
+UID:aa572b6c-381d-5bb7-af3a-b955fb653f82
+DESCRIPTION:Come get a front-seat account of the innovation war being wage
+ d between the United States and China. Venture capitalist Josh Zoffler say
+ s Washington has gotten tech competition completely wrong\, and he’s got
+  a plan for America to leapfrog its rivals.\n\nMore info & tickets: https:
+ //www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
+ torium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-c
+ hina
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Economy 2027: Will the “Boomcession” Continue?
+DTSTART:20270211T190000Z
+DTEND:20270211T210000Z
+DTSTAMP:20261202T011725Z
+UID:1ff93ec1-36e6-5962-8607-a537947d06ec
+DESCRIPTION:The Walter E. Hoadley Annual Economic Forecast\, presented by 
+ Bank of America.\nThe current state of the U.S. economy has been described
+  as a “boomcession”: Even as a surge in AI investment is boosting the 
+ stock market and GDP\, many ordinary Americans are feeling left behind. To
+  be sure\, the economy is still booming\, at least on paper\, and consumer
+ s are still spending\, But inflation\, rising gas prices\, and borrowing c
+ osts are all putting the squeeze on households.\n\nMore info & tickets: ht
+ tps://www.commonwealthclub.org/events/2027-02-11/economy-2027-will-boomces
+ sion-continue
+LOCATION:The Commonwealth Club of California\, 110 The Embarcadero\, San F
+ rancisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-02-11/economy-2027-will-b
+ oomcession-continue
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Amory Lovins on Disruptive Energy Futures
+DTSTART:20270224T023000Z
+DTEND:20270224T043000Z
+DTSTAMP:20261202T011725Z
+UID:10a3fe16-9a50-5014-9814-e6065afbfc2b
+DESCRIPTION:In a visionary essay in Foreign Affairs\, physicist Amory Lovi
+ ns opened by asking\, “Where are America's formal or de facto energy pol
+ icies leading us? Where might we choose to go instead?” That was 50 year
+ s ago. And those critical questions remain just as relevant today\, especi
+ ally against the backdrop of geopolitical tensions\, energy security conce
+ rns\, and accelerating climate disruption.\n\nMore info & tickets: https:/
+ /www.commonwealthclub.org/events/2027-02-23/amory-lovins-disruptive-energy
+ -futures
+LOCATION:The Commonwealth Club of California\, Taube Family Auditorium\, S
+ an Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-02-23/amory-lovins-disrup
+ tive-energy-futures
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Timnit Gebru: The Rise of AI and the Radicalization of a Tech Idea
  list
-DTSTART:20270226T030000Z
-DTEND:20270226T050000Z
-DTSTAMP:20261101T124323Z
+DTSTART;TZID=America/Los_Angeles:20270225T190000
+DTEND;TZID=America/Los_Angeles:20270225T210000
+DTSTAMP:20261202T011725Z
 UID:90338e37-5d83-5e4c-a8f8-d852faf96283
-DESCRIPTION:How can Silicon Valley produce better\, human-centered\, equit
- able technology?\n\nMore info & tickets: https://www.commonwealthclub.org/
- events/2027-02-25/timnit-gebru-rise-ai-and-radicalization-tech-idealist
-LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
- torium\, San Francisco\, CA
+DESCRIPTION:More info & tickets: https://www.commonwealthclub.org/events/2
+ 027-02-25/timnit-gebru-rise-ai-and-radicalization-tech-idealist
 URL:https://www.commonwealthclub.org/events/2027-02-25/timnit-gebru-rise-a
  i-and-radicalization-tech-idealist
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:George Hammond: Reading Others' Personalities
+DTSTART:20270302T020000Z
+DTEND:20270302T040000Z
+DTSTAMP:20261202T011725Z
+UID:48d8f670-245e-5d7e-9391-58d556189fde
+DESCRIPTION:Reading others’ personalities is something we all do every d
+ ay. But how accurately?\nSome managers seem to be born with the ability to
+  read\, and then successfully manipulate\, their sales staff. And some art
+ ists intuitively create images or songs that resonate deeply with how mill
+ ions feel—even though they were hardly aware of those feelings themselve
+ s.\nBut is reading others’ personalities accurately like that a skill th
+ at can be learned?\n\nMore info & tickets: https://www.commonwealthclub.or
+ g/events/2027-03-01/george-hammond-reading-others-personalities
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
+ torium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-03-01/george-hammond-read
+ ing-others-personalities
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Robert Sutton\, Alison Fragale and Kim Scott: 20 Years of the Defi
+ nitive Guide to Working with and Surviving Bullies\, Jerks and More
+DTSTART:20270303T020000Z
+DTEND:20270303T040000Z
+DTSTAMP:20261202T011725Z
+UID:dfe4043e-a0b5-542d-a64e-4cea40c321b6
+DESCRIPTION:Twenty years ago\, Stanford professor Dr. Robert Sutton publis
+ hed a popular business book about workplace bullying. Provocatively titled
+  The No A--hole Rule: Building a Civilized Workplace and Surviving One Tha
+ t Isn’t\, the book became a bestseller and spawned a sequel. \n\nMore i
+ nfo & tickets: https://www.commonwealthclub.org/events/2027-03-02/robert-s
+ utton-alison-fragale-and-kim-scott-20-years-definitive-guide-working-and
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
+ torium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-03-02/robert-sutton-aliso
+ n-fragale-and-kim-scott-20-years-definitive-guide-working-and
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Chip Bergh: A Levi’s Story
 DTSTART:20270305T020000Z
 DTEND:20270305T040000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:898e93b4-c0c3-52ed-93cb-504360a7ae0f
 DESCRIPTION:How are great brands built—and rebuilt? How do grand leaders
   ignite growth? The former president and CEO of Levi Strauss & Co. joins u
@@ -888,10 +747,99 @@ URL:https://www.commonwealthclub.org/events/2027-03-04/chip-bergh-levis-st
  ory
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Lindsey Caplan and Anthony Veneziale: The Art and Science of What 
+ Moves Us and How to Move Others
+DTSTART:20270312T020000Z
+DTEND:20270312T040000Z
+DTSTAMP:20261202T011725Z
+UID:fb6aae0d-f963-5ef7-8775-e94003c1f2fb
+DESCRIPTION:What does it take to move a room full of people? And what can 
+ the co-creator of Broadway's Freestyle Love Supreme teach us about how it 
+ happens?\nJoin screenwriter-turned-organizational psychologist and author 
+ Lindsey Caplan and Anthony Veneziale\, co-creator of the Tony Award-winnin
+ g Freestyle Love Supreme alongside Lin-Manuel Miranda and Thomas Kail\, fo
+ r an evening that's part performance\, part conversation\, and anything bu
+ t a traditional book talk.\n\nMore info & tickets: https://www.commonwealt
+ hclub.org/events/2027-03-11/lindsey-caplan-and-anthony-veneziale-art-and-s
+ cience-what-moves-us-and-how-move
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
+ torium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-03-11/lindsey-caplan-and-
+ anthony-veneziale-art-and-science-what-moves-us-and-how-move
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vladimir Alexandrov: Imperial Russian Support for the Union During
+  the Civil War
+DTSTART:20270319T003000Z
+DTEND:20270319T023000Z
+DTSTAMP:20261202T011725Z
+UID:c4a788b4-c0e1-541d-bf2a-0a2eae4398a4
+DESCRIPTION:In 1863\, as the Civil War raged\, Russian warships suddenly a
+ ppeared in New York and San Francisco\, sparking celebrations across the N
+ orth and raising hopes that Russia might support the United States should 
+ Britain and France recognize the Confederacy.\n\nMore info & tickets: http
+ s://www.commonwealthclub.org/events/2027-03-18/vladimir-alexandrov-imperia
+ l-russian-support-union-during-civil-war
+LOCATION:The Commonwealth Club of California\, Toni Rembe Rock Auditorium
+ \, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-03-18/vladimir-alexandrov
+ -imperial-russian-support-union-during-civil-war
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:European Travel Guru Rick Steves: Italy for Food Lovers
+DTSTART:20270323T010000Z
+DTEND:20270323T030000Z
+DTSTAMP:20261202T011725Z
+UID:4ecaae70-b678-5261-a763-ba61546b5f35
+DESCRIPTION:Join Rick Steves for an evening of la dolce vita! His new book
+ \, Rick Steves Italy for Food Lovers\, shows you how to experience the bes
+ t of Italy through the timeless pleasures of its cuisine. \n\nMore info &
+  tickets: https://www.commonwealthclub.org/events/2027-03-22/european-trav
+ el-guru-rick-steves-italy-food-lovers
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
+ torium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-03-22/european-travel-gur
+ u-rick-steves-italy-food-lovers
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zephyr Teachout: Anti-Monopoly\, A Citizen’s Guide
+DTSTART:20270324T010000Z
+DTEND:20270324T030000Z
+DTSTAMP:20261202T011725Z
+UID:493a388a-af19-593e-b1b7-62ac9db7dbc0
+DESCRIPTION:In the midterm election\, Americans told pollsters their top p
+ riorities included affordability and corruption. The result was a nationwi
+ de wave of flipped seats and legislative takeovers. \n\nMore info & ticke
+ ts: https://www.commonwealthclub.org/events/2027-03-23/zephyr-teachout-ant
+ i-monopoly-citizens-guide
+LOCATION:Commonwealth Club World Affairs of California\, Toni Rembe Rock A
+ uditorium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-03-23/zephyr-teachout-ant
+ i-monopoly-citizens-guide
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Robert Mark Kamen: A Screenwriter’s Journey
+DTSTART:20270326T003000Z
+DTEND:20270326T023000Z
+DTSTAMP:20261202T011725Z
+UID:6e014ddd-07b0-54fe-bab6-8961a3b0d9f5
+DESCRIPTION:The man who wrote The Karate Kid\, The Fifth Element\, and the
+  Taken franchises was also an international drug trafficker. True\, and he
+  says that’s not even the craziest part of his life\, which he recounts 
+ in his new memoir A Very Particular Set of Skills. Come see him at Commonw
+ ealth Club World Affairs to hear all about it.\n\nMore info & tickets: htt
+ ps://www.commonwealthclub.org/events/2027-03-25/robert-mark-kamen-screenwr
+ iters-journey
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
+ torium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-03-25/robert-mark-kamen-s
+ creenwriters-journey
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Humanities West Presents Beethoven the Revolutionary
 DTSTART:20270327T000000Z
 DTEND:20270327T020000Z
-DTSTAMP:20261101T124323Z
+DTSTAMP:20261202T011725Z
 UID:bb07bf8a-872b-5989-b23a-84e1b8cdfe2b
 DESCRIPTION:Ludwig van Beethoven died on March 26\, 1827\, after a lifetim
  e of composing music that still thrills audiences around the world. Humani
@@ -905,5 +853,44 @@ LOCATION:The Commonwealth Club of California\, Taube Family Auditorium\, S
  an Francisco\, CA
 URL:https://www.commonwealthclub.org/events/2027-03-26/humanities-west-pre
  sents-beethoven-revolutionary
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Humanities West presents Mark Twain in His Own Words
+DTSTART:20270424T000000Z
+DTEND:20270424T020000Z
+DTSTAMP:20261202T011725Z
+UID:d2f4796f-c651-5db8-a948-896a2ea957a4
+DESCRIPTION:Sit down with Humanities West to enjoy one of the first stand-
+ up comedians: Mark Twain. In his own words.\nMark Twain’s worldwide on-s
+ tage performances in the 19th century were successfully imitated by many g
+ reat actors throughout the second half of the 20th century\, including Mar
+ k Dawidziak\, who has been impersonating Twain for over 45 years. And no l
+ onger needs any makeup to pull that off.\n\nMore info & tickets: https://w
+ ww.commonwealthclub.org/events/2027-04-23/humanities-west-presents-mark-tw
+ ain-his-own-words
+LOCATION:The Commonwealth Club of California\, Taube Family Auditorium\, S
+ an Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-04-23/humanities-west-pre
+ sents-mark-twain-his-own-words
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:An Evening with Dan Ashley: Side Quests to Significance
+DTSTART:20270604T010000Z
+DTEND:20270604T030000Z
+DTSTAMP:20261202T011725Z
+UID:8ff6fd3f-a124-5b35-84a6-9e92828ef3b3
+DESCRIPTION:What if the measure of a significant life isn't what you accum
+ ulated\, but what you awakened in other people?\n"An Evening with Dan Ashl
+ ey" is not simply an interview with a celebrated broadcaster and musician.
+  It is a 65-minute journey through the "side quests" that shaped Dan's lif
+ e—and the people who became better\, braver and more purposeful because 
+ he chose to pursue them.\nThis evening asks a simple question: Who will yo
+ u become because of the life you've been given?\n\nMore info & tickets: ht
+ tps://www.commonwealthclub.org/events/2027-06-03/evening-dan-ashley-side-q
+ uests-significance
+LOCATION:Commonwealth Club World Affairs of California\, Taube Family Audi
+ torium\, San Francisco\, CA
+URL:https://www.commonwealthclub.org/events/2027-06-03/evening-dan-ashley-
+ side-quests-significance
 END:VEVENT
 END:VCALENDAR
